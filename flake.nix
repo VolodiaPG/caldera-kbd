@@ -42,7 +42,7 @@
           board = "nice_nano@2.0.0//zmk";
           shield = "settings_reset";
 
-          zephyrDepsHash = "sha256-Y+QtAFAsJ4KPFysMesykbqR6kb63uvWRmLeMC5ZkjKs=";
+          zephyrDepsHash = "sha256-UAzb4OqLBddEcrWSknfmlHKPQSsJnYJusxim/6w7pPU=";
 
           meta = {
             description = "ZMK firmware for resetting keyboard";
@@ -72,7 +72,7 @@
           board = "nice_nano@2.0.0//zmk";
           shield = "caldera_%PART%";
 
-          zephyrDepsHash = "sha256-Y+QtAFAsJ4KPFysMesykbqR6kb63uvWRmLeMC5ZkjKs=";
+          zephyrDepsHash = "sha256-UAzb4OqLBddEcrWSknfmlHKPQSsJnYJusxim/6w7pPU=";
 
           enableZmkStudio = true;
 

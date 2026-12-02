@@ -13,9 +13,15 @@
 #
 ---
 include:
-  - board: nice_nano@2.0.0
+  # "//zmk" selects the ZMK variant of the board. Without it, the firmware
+  # has no ZMK board support: USB shows the device, but no keys and no BLE.
+  - board: nice_nano@2.0.0//zmk
     shield: caldera_left
-  - board: nice_nano@2.0.0
+    snippet: studio-rpc-usb-uart
+    artifact-name: caldera_left
+  - board: nice_nano@2.0.0//zmk
     shield: caldera_right
-  - board: nice_nano@2.0.0
+    artifact-name: caldera_right
+  - board: nice_nano@2.0.0//zmk
     shield: settings_reset
+    artifact-name: settings_reset

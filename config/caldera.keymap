@@ -9,13 +9,13 @@
 
                 combo_bspc {
                         timeout-ms = <40>;
-                        require-prior-idle-ms = <80>;
+                        require-prior-idle-ms = <50>;
                         key-positions = <31 32>; // J + K
                         bindings = <&kp BSPC>;
                 };
                 combo_enter {
                         timeout-ms = <40>;
-                        require-prior-idle-ms = <80>;
+                        require-prior-idle-ms = <50>;
                         key-positions = <32 33>; // K + L
                         bindings = <&kp ENTER>;
                 };
